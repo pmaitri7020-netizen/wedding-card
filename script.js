@@ -1,6 +1,6 @@
 /* =====================================================================
    ROYAL GUJARATI WEDDING INVITATION — INTERACTIVE EXPERIENCE
-   Mihir weds Jaimini • 14–17 February 2027 • Palanpur, Gujarat
+   Dr. Mihir weds Dr. Jaimini • 14–17 February 2027 • Palanpur, Gujarat
    ===================================================================== */
 
 (function () {
@@ -18,15 +18,13 @@
       labh: 'LABH',
       inv_ganesh: '|| Shree Ganeshay Namah ||',
       inv_umiya: '|| Shree Umiya Matay Namah ||',
-      gate_kicker: 'The Royal Wedding Patrika of',
-      gate_hint: 'Tap the golden royal seal to enter the celebration',
+      gate_kicker: 'The Wedding Patrika of',
+      gate_hint: 'Tap the golden seal to enter the celebration',
       nav_invite: 'Invitation',
       nav_scratch: 'Muhurat',
       nav_events: 'Events',
       nav_fun: 'Fun Zone',
       nav_venues: 'Venues',
-      nav_rsvp: 'RSVP',
-      hero_kicker: 'A Royal Gujarati Celebration of Love',
       weds: 'weds',
       hero_date: '14 – 17 February 2027',
       hero_city: 'Palanpur, Gujarat',
@@ -39,7 +37,7 @@
       shloka: '“Two souls, one timeless rhythm — blessed by Lord Ganesh and Maa Umiya, united with the love of two cherished families.”',
       host_badge: 'Warmly Hosting',
       groom_parents_lead: 'With immense joy & gratitude,',
-      groom_parents: 'Mr. Anilbhai Karshanbhai Rod (Patel)<br />&amp; Mrs. Shantaben',
+      groom_parents: 'Mr. Anilbhai Patel<br />&amp; Mrs. Shantaben',
       invite_body: 'cordially invite you &amp; your family to bless and celebrate the auspicious wedding of their beloved son',
       together: 'Two Hearts • One Bond',
       bride_badge: 'With Love',
@@ -55,7 +53,7 @@
       cd_mins: 'Minutes',
       cd_secs: 'Seconds',
       scratch_pill: '✨ Interactive Surprise',
-      scratch_title: 'Scratch the Royal Gold Foil to Reveal the Shubh Muhurat!',
+      scratch_title: 'Scratch the Gold Foil to Reveal the Shubh Muhurat!',
       scratch_tip: 'Use your finger or mouse to gently rub the shining gold card below',
       rev_kicker: 'Shubh Hast Melap Muhurat',
       rev_day: 'Tuesday',
@@ -65,9 +63,9 @@
       rev_venue: '31 Gam Kadva Patidar Samaj Vadi, Palanpur',
       btn_reveal: 'Tap to Reveal Instantly',
       btn_scratch_again: 'Reset Foil',
-      ev_eyebrow: 'Four Days of Royal Festivities',
+      ev_eyebrow: 'Four Days of Festivities',
       ev_title: 'Mangalik Prasango',
-      ev_sub: 'Mark every sacred ritual, sangeet beat, garba twirl, and royal feast on your calendar',
+      ev_sub: 'Mark every sacred ritual, sangeet beat, garba twirl, and grand feast on your calendar',
       d1_day: 'Day 1 • Sunday',
       d1_date: '14 Feb 2027',
       d1_samvat: 'Samvat 2083 • Maha Sud-8',
@@ -85,49 +83,49 @@
       d2_ev1: 'Sangeet Beats, Dance Performances &amp; Sparkling Dandiya Raas!',
       d2_t1: '6:00 PM Onwards',
       d2_dress: 'Vibe: Chaniya Choli, Kediyu, Glam Ethnic &amp; Your Best Dance Moves!',
-      d3_ribbon: 'The Royal Wedding Day',
+      d3_ribbon: 'The Wedding Day',
       d3_day: 'Day 3 • Tuesday',
       d3_date: '16 Feb 2027',
       d3_samvat: 'Samvat 2083 • Maha Sud-10',
       d3_title: 'Jaan Prasthan &amp; Hast Melap',
-      d3_ev1: 'Jaan Prasthan (Royal Baraat)',
+      d3_ev1: 'Jaan Prasthan (Grand Baraat)',
       d3_t1: '2:00 PM',
       d3_ev2: 'Hast Melap (Wedding Muhurat)',
       d3_t2: '5:30 PM – 7:30 PM',
-      d3_dress: 'Vibe: Royal Maroon, Ivory, Gold &amp; Heritage Silks',
+      d3_dress: 'Vibe: Maroon, Ivory, Gold &amp; Heritage Silks',
       d4_day: 'Day 4 • Wednesday',
       d4_date: '17 Feb 2027',
       d4_samvat: 'Samvat 2083 • Maha Sud-11',
       d4_title: 'Bhojan Samarambh',
-      d4_ev1: 'Grand Royal Wedding Feast &amp; Blessings',
+      d4_ev1: 'Grand Wedding Feast &amp; Blessings',
       d4_t1: '6:00 PM Onwards (Until Your Arrival)',
       d4_dress: 'Vibe: Come Hungry, Leave Happy &amp; Blessed!',
       venue_home_short: 'At Our Residence • Ramjinagar Bhag-1, Juna Laxmipura, Palanpur',
       venue_main_full: 'Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur',
       add_cal: 'Add to Calendar',
       fun_eyebrow: 'Because Weddings Should Be Joyful!',
-      fun_title: 'The Royal Fun Zone',
-      fun_sub: 'Pick your squad, spin your Baraat destiny, and light a sacred diya for Mihir &amp; Jaimini',
+      fun_title: 'The Wedding Fun Zone',
+      fun_sub: 'Pick your squad, spin your Baraat destiny, and light a sacred diya for Dr. Mihir &amp; Dr. Jaimini',
       g1_badge: 'Squad Showdown',
       g1_title: 'Pick Your Wedding Squad!',
       g1_desc: 'Who brings more energy to the dance floor — Team Baraat or Team Swagat?',
-      team_mihir: 'Team Mihir',
+      team_mihir: 'Team Dr. Mihir',
       team_mihir_sub: 'Baraat Legends',
-      team_jaimini: 'Team Jaimini',
+      team_jaimini: 'Team Dr. Jaimini',
       team_jaimini_sub: 'Swagat Queens',
-      squad_default: 'Tap a side to cast your royal cheer!',
+      squad_default: 'Tap a side to cast your cheer!',
       excited_label: 'Most excited for:',
       chip_dandiya: '🎶 Sangeet &amp; Dandiya',
       chip_baraat: '🥁 Jaan Dance',
-      chip_feast: '🍽️ Royal Feast',
+      chip_feast: '🍽️ Grand Feast',
       chip_couple: '💑 Couple Selfies',
       g2_badge: 'Wedding Fortune',
       g2_title: 'Spin Your Wedding Destiny!',
-      g2_desc: 'Discover your official role at Mihir &amp; Jaimini’s wedding celebrations',
+      g2_desc: 'Discover your official role at Dr. Mihir &amp; Dr. Jaimini’s wedding celebrations',
       spin_go: 'SPIN',
-      fortune_default: 'Tap SPIN to reveal your hilarious royal title!',
+      fortune_default: 'Tap SPIN to reveal your fun wedding title!',
       g3_badge: 'Sacred Blessings',
-      g3_title: 'Light a Diya to Bless Mihir &amp; Jaimini',
+      g3_title: 'Light a Diya to Bless Dr. Mihir &amp; Dr. Jaimini',
       g3_desc: 'Tap each brass diya below to illuminate their new journey with warmth and prosperity',
       dw_1: 'Love',
       dw_2: 'Joy',
@@ -137,37 +135,21 @@
       dw_6: 'Harmony',
       dw_7: 'Forever',
       ven_eyebrow: 'Where to Celebrate',
-      ven_title: 'Royal Venues &amp; Directions',
+      ven_title: 'Venues &amp; Directions',
       ven1_type: 'Sangeet &amp; Dandiya • Wedding • Bhojan Samarambh',
       ven1_name: 'Shree 31 Gam Kadva Patidar Samaj Vadi',
       ven1_addr: 'Behind Sadhimata Mandir, Gathaman Road,<br />Palanpur, Dist. Banaskantha, Gujarat',
       ven1_note: '15 Feb (Sangeet &amp; Dandiya) • 16 Feb (Hast Melap) • 17 Feb (Feast)',
       ven2_type: 'Shubh Sthal • Groom’s Residence',
-      ven2_name: 'Shree Anilbhai Karshanbhai Rod (Patel)',
+      ven2_name: 'Shree Anilbhai Patel',
       ven2_addr: 'Ramjinagar Bhag-1, Juna Laxmipura,<br />Palanpur, Dist. Banaskantha, Gujarat',
       ven2_note: '14 Feb (Ganesh Sthapna) • 16 Feb (Jaan Prasthan at 2 PM)',
       phone_display: '+91 99795 65101',
       btn_maps: 'Open in Google Maps',
       btn_copy: 'Copy',
       btn_call: 'Call Family',
-      rsvp_eyebrow: 'Your Presence Is Our Greatest Gift',
-      rsvp_title: 'RSVP &amp; Royal Guestbook',
-      rsvp_sub: 'Drop a blessing on the wall &amp; send your RSVP directly to our family on WhatsApp',
-      lbl_name: 'Your Name / Family Name',
-      lbl_guests: 'Number of Guests',
-      lbl_squad: 'Cheer Squad',
-      lbl_events: 'Which events are you joining?',
-      chk_1: 'Ganesh Sthapna',
-      chk_2: 'Sangeet &amp; Dandiya',
-      chk_3: 'Wedding',
-      chk_4: 'Bhojan Feast',
-      lbl_wish: 'Warm Blessing / Fun Advice for the Couple',
-      btn_post_rsvp: 'Post Blessing &amp; Prepare WhatsApp RSVP',
-      wa_ready: 'Blessing added to the wall! Send it to Mihir’s family directly on WhatsApp:',
-      btn_send_wa: 'Send RSVP on WhatsApp (+91 99795 65101)',
-      wall_title: 'Royal Blessings Wall',
       footer_date: '16 February 2027 • Palanpur, Gujarat',
-      footer_note: 'With heartfelt compliments &amp; eager anticipation,<br /><strong>Rod (Patel) Family &amp; Relatives</strong><br />Shree Anilbhai Karshanbhai Rod (Patel) &amp; Mrs. Shantaben • +91 99795 65101',
+      footer_note: 'With heartfelt compliments &amp; eager anticipation,<br /><strong>Patel Family &amp; Relatives</strong><br />Shree Anilbhai Patel &amp; Mrs. Shantaben • +91 99795 65101',
       btn_replay: 'Replay Palace Doors',
       btn_top: 'Back to Top',
     },
@@ -176,15 +158,13 @@
       labh: 'લાભ',
       inv_ganesh: '।। શ્રી ગણેશાય નમઃ ।।',
       inv_umiya: '।। શ્રી ઉમિયા માતાય નમઃ ।।',
-      gate_kicker: 'શાહી લગ્ન પત્રિકા',
-      gate_hint: 'આમંત્રણ ખોલવા માટે સોનેરી શાહી મહોર પર ટૅપ કરો',
+      gate_kicker: 'શુભ લગ્ન પત્રિકા',
+      gate_hint: 'આમંત્રણ ખોલવા માટે સોનેરી મહોર પર ટૅપ કરો',
       nav_invite: 'આમંત્રણ',
       nav_scratch: 'મુહૂર્ત',
       nav_events: 'પ્રસંગો',
       nav_fun: 'મસ્તી ઝોન',
       nav_venues: 'સ્થળ',
-      nav_rsvp: 'શુભેચ્છા',
-      hero_kicker: 'પ્રેમ અને પરંપરાનો શાહી ઉત્સવ',
       weds: 'સંગ',
       hero_date: '૧૪ – ૧૭ ફેબ્રુઆરી ૨૦૨૭',
       hero_city: 'પાલનપુર, ગુજરાત',
@@ -197,14 +177,14 @@
       shloka: '“શ્રી ગણેશજી અને શ્રી ઉમિયા માતાજીની અસીમ કૃપાથી, બે સ્નેહી પરિવારોના મિલનનો આ મંગલ અવસર આપ સૌના આશીર્વાદથી વધુ શોભશે.”',
       host_badge: 'સ્નેહી નિમંત્રક',
       groom_parents_lead: 'સહર્ષ ખુશાલી સાથે,',
-      groom_parents: 'શ્રી અનિલભાઈ કરશનભાઈ રોડ (પટેલ)<br />અને શ્રીમતી શાંતાબેન',
+      groom_parents: 'શ્રી અનિલભાઈ પટેલ<br />અને શ્રીમતી શાંતાબેન',
       invite_body: 'આપને તથા આપના પરિવારને અમારા સુપુત્રના શુભ લગ્ન પ્રસંગે પધારી આશીર્વાદ આપવા ભાવભર્યું આમંત્રણ પાઠવીએ છીએ',
       together: 'બે હૃદય • એક બંધન',
       bride_badge: 'સ્નેહ સંગે',
       bride_parents_lead: 'સુપુત્રી',
       bride_parents: 'શ્રી કાંતિલાલ<br />અને શ્રીમતી મંજુલાબેન',
       bride_note: 'પરંપરા, સ્નેહ અને અખૂટ ખુશીઓ સાથે બંને પરિવારોના મંગલ મિલનનો આ પાવન અવસર',
-      couple_tagline: '“સપનાઓથી સાત ફેરાની સફર — પાલનપુરના આ શાહી ઉત્સવમાં આપનું હાર્દિક સ્વાગત છે!”',
+      couple_tagline: '“સપનાઓથી સાત ફેરાની સફર — પાલનપુરના આ મંગલ ઉત્સવમાં આપનું હાર્દિક સ્વાગત છે!”',
       cd_eyebrow: 'મંગલ ઘડીની પ્રતીક્ષા',
       cd_title: 'હસ્ત મેળાપનું કાઉન્ટડાઉન',
       cd_sub: 'દરેક પળ આપણને જાન અને ઢોલના તાલની નજીક લાવે છે!',
@@ -223,7 +203,7 @@
       rev_venue: '૩૧ ગામ કડવા પાટીદાર સમાજ વાડી, પાલનપુર',
       btn_reveal: 'સીધું જ ખોલો',
       btn_scratch_again: 'ફરીથી સ્ક્રૅચ કરો',
-      ev_eyebrow: 'ચાર દિવસનો શાહી ઉત્સવ',
+      ev_eyebrow: 'ચાર દિવસનો મંગલ ઉત્સવ',
       ev_title: 'માંગલિક પ્રસંગો',
       ev_sub: 'દરેક માંગલિક વિધિ, સંગીત, દાંડીયા રાસ અને ભોજન સમારંભનો સમય નોંધી લેશો',
       d1_day: 'દિવસ ૧ • રવિવાર',
@@ -243,7 +223,7 @@
       d2_ev1: 'સંગીત સંધ્યા, ડાન્સ પરફોર્મન્સ અને ઝગમગતા દાંડીયા રાસની મહેફિલ!',
       d2_t1: 'સાંજે ૬-૦૦ કલાકે',
       d2_dress: 'થીમ: ચણિયા ચોળી, કેડિયું અને તમારો બેસ્ટ સંગીત-ગરબા અંદાજ!',
-      d3_ribbon: 'શાહી લગ્ન દિવસ',
+      d3_ribbon: 'શુભ લગ્ન દિવસ',
       d3_day: 'દિવસ ૩ • મંગળવાર',
       d3_date: 'તા. ૧૬-૨-૨૦૨૭',
       d3_samvat: 'સંવત ૨૦૮૩ • મહા સુદ-૧૦',
@@ -252,26 +232,26 @@
       d3_t1: 'બપોરે ૨-૦૦ કલાકે',
       d3_ev2: '।। હસ્ત મેળાપ ।।',
       d3_t2: 'સાંજે ૫-૩૦ થી ૭-૩૦ કલાકે',
-      d3_dress: 'થીમ: શાહી મરૂન, ક્રીમ, સોનેરી અને ટ્રેડિશનલ સિલ્ક',
+      d3_dress: 'થીમ: મરૂન, ક્રીમ, સોનેરી અને ટ્રેડિશનલ સિલ્ક',
       d4_day: 'દિવસ ૪ • બુધવાર',
       d4_date: 'તા. ૧૭-૨-૨૦૨૭',
       d4_samvat: 'સંવત ૨૦૮૩ • મહા સુદ-૧૧',
       d4_title: '।। ભોજન સમારંભ ।।',
-      d4_ev1: 'સ્વાદિષ્ટ શાહી ભોજન અને સ્નેહ મિલન',
+      d4_ev1: 'સ્વાદિષ્ટ ભોજન અને સ્નેહ મિલન',
       d4_t1: 'સાંજે ૬-૦૦ કલાક થી આપના આગમન સુધી',
       d4_dress: 'થીમ: ભરપેટ પ્રેમ અને મીઠાઈની મહેફિલ!',
       venue_home_short: 'અમારા નિવાસસ્થાને • રામજીનગર ભાગ-૧, જુના લક્ષ્મીપુરા, પાલનપુર',
       venue_main_full: 'શ્રી ૩૧ ગામ કડવા પાટીદાર સમાજ વાડી, સધીમાતા મંદિર પાછળ, ગઠામણ રોડ, પાલનપુર, જી. બ.કાં.',
       add_cal: 'કેલેન્ડરમાં ઉમેરો',
       fun_eyebrow: 'લગ્ન એટલે ખુશીઓ અને મસ્તી!',
-      fun_title: 'શાહી મસ્તી ઝોન',
-      fun_sub: 'તમારી ટીમ પસંદ કરો, લગ્નનું ભવિષ્ય ફેરવો અને મિહિર-જૈમિની માટે દીવો પ્રગટાવો',
+      fun_title: 'લગ્ન મસ્તી ઝોન',
+      fun_sub: 'તમારી ટીમ પસંદ કરો, લગ્નનું ભવિષ્ય ફેરવો અને ડૉ. મિહિર-ડૉ. જૈમિની માટે દીવો પ્રગટાવો',
       g1_badge: 'ટીમ મુકાબલો',
       g1_title: 'તમારી ફેવરિટ ટીમ પસંદ કરો!',
       g1_desc: 'ડાન્સ ફ્લોર પર કોનો વટ વધારે — જાનૈયા કે માંડવિયા?',
-      team_mihir: 'ટીમ મિહિર',
+      team_mihir: 'ટીમ ડૉ. મિહિર',
       team_mihir_sub: 'જાનના રાજા',
-      team_jaimini: 'ટીમ જૈમિની',
+      team_jaimini: 'ટીમ ડૉ. જૈમિની',
       team_jaimini_sub: 'સ્વાગતની રાણીઓ',
       squad_default: 'વોટ આપવા માટે તમારી ટીમ પર ટૅપ કરો!',
       excited_label: 'સૌથી વધુ ઉત્સાહ શેનો છે?',
@@ -281,11 +261,11 @@
       chip_couple: '💑 કપલ સેલ્ફી',
       g2_badge: 'લગ્નનું ભવિષ્ય',
       g2_title: 'તમારું લગ્ન ટાઇટલ જાણો!',
-      g2_desc: 'મિહિર અને જૈમિનીના લગ્નમાં તમારી ખાસ ભૂમિકા કઈ હશે?',
+      g2_desc: 'ડૉ. મિહિર અને ડૉ. જૈમિનીના લગ્નમાં તમારી ખાસ ભૂમિકા કઈ હશે?',
       spin_go: 'ફેરવો',
-      fortune_default: 'તમારું મજેદાર શાહી ટાઇટલ જાણવા માટે સ્પિન બટન દબાવો!',
+      fortune_default: 'તમારું મજેદાર લગ્ન ટાઇટલ જાણવા માટે સ્પિન બટન દબાવો!',
       g3_badge: 'પાવન આશીર્વાદ',
-      g3_title: 'મિહિર અને જૈમિની માટે શુભ દીવો પ્રગટાવો',
+      g3_title: 'ડૉ. મિહિર અને ડૉ. જૈમિની માટે શુભ દીવો પ્રગટાવો',
       g3_desc: 'તેમના નવજીવનને પ્રેમ અને સમૃદ્ધિથી ઉજાગર કરવા દરેક દીવા પર ટૅપ કરો',
       dw_1: 'પ્રેમ',
       dw_2: 'ખુશી',
@@ -301,41 +281,24 @@
       ven1_addr: 'સધીમાતા મંદિર પાછળ, ગઠામણ રોડ,<br />પાલનપુર, જી. બનાસકાંઠા, ગુજરાત',
       ven1_note: '૧૫ ફેબ્રુ (સંગીત અને દાંડીયા) • ૧૬ ફેબ્રુ (હસ્ત મેળાપ) • ૧૭ ફેબ્રુ (ભોજન)',
       ven2_type: 'શુભ સ્થળ • નિવાસસ્થાન',
-      ven2_name: 'શ્રી અનિલભાઈ કરશનભાઈ રોડ (પટેલ)',
+      ven2_name: 'શ્રી અનિલભાઈ પટેલ',
       ven2_addr: 'રામજીનગર ભાગ-૧, જુના લક્ષ્મીપુરા,<br />પાલનપુર, જી. બનાસકાંઠા, ગુજરાત',
       ven2_note: '૧૪ ફેબ્રુ (ગણેશ સ્થાપના) • ૧૬ ફેબ્રુ (જાન પ્રસ્થાન બપોરે ૨ વાગ્યે)',
       phone_display: 'મો. ૯૯૭૯૫ ૬૫૧૦૧',
       btn_maps: 'Google Maps માં જુઓ',
       btn_copy: 'કૉપિ કરો',
       btn_call: 'કૉલ કરો',
-      rsvp_eyebrow: 'આપનું આગમન એ જ અમારા માટે અમૂલ્ય ભેટ',
-      rsvp_title: 'શુભેચ્છા સંદેશ અને RSVP',
-      rsvp_sub: 'નીચે તમારો આશીર્વાદ લખો અને WhatsApp દ્વારા અમારા પરિવારને જાણ કરો',
-      lbl_name: 'આપનું નામ / પરિવારનું નામ',
-      lbl_guests: 'મહેમાનોની સંખ્યા',
-      lbl_squad: 'તમારી ટીમ',
-      lbl_events: 'આપ કયા પ્રસંગોમાં પધારશો?',
-      chk_1: 'ગણેશ સ્થાપના',
-      chk_2: 'સંગીત અને દાંડીયા',
-      chk_3: 'હસ્ત મેળાપ',
-      chk_4: 'ભોજન સમારંભ',
-      lbl_wish: 'નવદંપતી માટે શુભેચ્છા સંદેશ',
-      btn_post_rsvp: 'શુભેચ્છા ઉમેરો અને WhatsApp RSVP બનાવો',
-      wa_ready: 'તમારી શુભેચ્છા દીવાલ પર ઉમેરાઈ ગઈ! હવે WhatsApp પર મોકલો:',
-      btn_send_wa: 'WhatsApp પર RSVP મોકલો (99795 65101)',
-      wall_title: 'શાહી શુભેચ્છા દીવાલ',
       footer_date: '૧૬ ફેબ્રુઆરી ૨૦૨૭ • પાલનપુર, ગુજરાત',
-      footer_note: 'સ્નેહાધીન,<br /><strong>શ્રી અનિલભાઈ કરશનભાઈ રોડ (પટેલ) અને સમસ્ત પરિવાર</strong><br />રામજીનગર ભાગ-૧, જુના લક્ષ્મીપુરા, પાલનપુર • મો. ૯૯૭૯૫ ૬૫૧૦૧',
-      btn_replay: 'શાહી દરવાજા ફરી ખોલો',
+      footer_note: 'સ્નેહાધીન,<br /><strong>શ્રી અનિલભાઈ પટેલ અને સમસ્ત પરિવાર</strong><br />રામજીનગર ભાગ-૧, જુના લક્ષ્મીપુરા, પાલનપુર • મો. ૯૯૭૯૫ ૬૫૧૦૧',
+      btn_replay: 'દરવાજા ફરી ખોલો',
       btn_top: 'ઉપર જાઓ',
     }
   };
 
-  let currentLang = localStorage.getItem('mj_lang') || 'en';
+  let currentLang = 'en';
 
   function applyLanguage(lang) {
     currentLang = lang;
-    localStorage.setItem('mj_lang', lang);
     document.documentElement.setAttribute('data-lang', lang);
     document.documentElement.lang = lang === 'gu' ? 'gu' : 'en';
 
@@ -468,7 +431,7 @@
       showToast(currentLang === 'gu' ? 'સંગીત બંધ કર્યું' : 'Music paused');
     } else {
       startMusic();
-      showToast(currentLang === 'gu' ? 'શાહી રાગ શરૂ થયો ♪' : 'Playing royal chime melody ♪');
+      showToast(currentLang === 'gu' ? 'મધુર રાગ શરૂ થયો ♪' : 'Playing wedding chime melody ♪');
     }
   });
 
@@ -703,10 +666,10 @@
     sCtx.strokeRect(12, 12, w - 24, h - 24);
 
     sCtx.fillStyle = '#3d0a13';
-    sCtx.font = 'bold 20px "Cinzel", Georgia, serif';
+    sCtx.font = 'bold 20px "Playfair Display", Georgia, serif';
     sCtx.textAlign = 'center';
     sCtx.fillText(currentLang === 'gu' ? 'અહીં સ્ક્રૅચ કરો ✨' : 'SCRATCH HERE ✨', w / 2, h / 2 - 8);
-    sCtx.font = '600 13px "Plus Jakarta Sans", sans-serif';
+    sCtx.font = '600 12px "Montserrat", sans-serif';
     sCtx.fillText(currentLang === 'gu' ? 'શુભ હસ્ત મેળાપ મુહૂર્ત જોવા માટે' : 'To reveal the auspicious Hast Melap date', w / 2, h / 2 + 18);
   }
 
@@ -768,8 +731,8 @@
     const pj = 100 - pm;
     document.getElementById('meterMihir').style.width = `${pm}%`;
     document.getElementById('meterJaimini').style.width = `${pj}%`;
-    document.getElementById('pctMihir').textContent = currentLang === 'gu' ? `${pm}% મિહિર` : `${pm}% Mihir`;
-    document.getElementById('pctJaimini').textContent = currentLang === 'gu' ? `${pj}% જૈમિની` : `${pj}% Jaimini`;
+    document.getElementById('pctMihir').textContent = currentLang === 'gu' ? `${pm}% ડૉ. મિહિર` : `${pm}% Dr. Mihir`;
+    document.getElementById('pctJaimini').textContent = currentLang === 'gu' ? `${pj}% ડૉ. જૈમિની` : `${pj}% Dr. Jaimini`;
 
     document.getElementById('voteMihirBtn').classList.toggle('selected', votes.mine === 'mihir');
     document.getElementById('voteJaiminiBtn').classList.toggle('selected', votes.mine === 'jaimini');
@@ -783,12 +746,12 @@
     const quipEl = document.getElementById('squadQuip');
     if (team === 'mihir') {
       quipEl.textContent = currentLang === 'gu'
-        ? '🥁 વાહ! ટીમ મિહિર જાનમાં ધમાલ મચાવવા તૈયાર છે!'
-        : '🥁 Boom! Team Mihir is ready to rock the Baraat!';
+        ? '🥁 વાહ! ટીમ ડૉ. મિહિર જાનમાં ધમાલ મચાવવા તૈયાર છે!'
+        : '🥁 Boom! Team Dr. Mihir is ready to rock the Baraat!';
     } else {
       quipEl.textContent = currentLang === 'gu'
-        ? '👑 શાનદાર! ટીમ જૈમિનીના ગરબા અને સ્વાગતનો વટ પડશે!'
-        : '👑 Royal choice! Team Jaimini owns the Swagat & Garba!';
+        ? '👑 શાનદાર! ટીમ ડૉ. જૈમિનીના ગરબા અને સ્વાગતનો વટ પડશે!'
+        : '👑 Awesome choice! Team Dr. Jaimini owns the Swagat & Garba!';
     }
     const r = ev.currentTarget.getBoundingClientRect();
     burstConfetti(35, r.left + r.width / 2, r.top + r.height / 2);
@@ -803,7 +766,7 @@
     'સંગીત પ્લેલિસ્ટ અને ગરબા સ્ટેપ્સ તૈયાર રાખજો! ૧૫ ફેબ્રુઆરીએ સાંજે ૬ વાગ્યે મળીએ! 🎶💃',
     'નાગિન ડાન્સની સ્પેશિયલ પરમિશન મંજૂર છે! 🐍🥁',
     'ખાસ ટિપ: ૧૭ ફેબ્રુઆરીએ ભોજન સમારંભ માટે ભૂખ રાખજો! 🍯',
-    'મિહિર અને જૈમિની તમારી સાથે સેલ્ફી લેવા આતુર છે! 📸',
+    'ડૉ. મિહિર અને ડૉ. જૈમિની તમારી સાથે સેલ્ફી લેવા આતુર છે! 📸',
   ];
   document.querySelectorAll('.ex-chip').forEach((chip, idx) => {
     chip.addEventListener('click', () => {
@@ -824,7 +787,7 @@
     { label: 'Sangeet\nStar', color: '#8b1c2e', msg: '🎶 Certified Sangeet & Dandiya Champion! Everyone’s copying your moves on 15 Feb!' },
     { label: 'Feast\nVIP', color: '#0f5e55', msg: '🍯 Official Gulab Jamun Inspector — first in line at the Bhojan Samarambh!' },
     { label: 'Baraat\nStar', color: '#c48a14', msg: '🥁 Lead Naagin Dancer of the Jaan! Bring extra energy on 16 Feb at 2 PM!' },
-    { label: 'Selfie\nRoyalty', color: '#5c1424', msg: '📸 Royal Selfie Champion! Expect 147 family group photos with Mihir & Jaimini!' },
+    { label: 'Selfie\nStar', color: '#5c1424', msg: '📸 Selfie Champion! Expect 147 family group photos with Dr. Mihir & Dr. Jaimini!' },
     { label: 'Happy\nTears', color: '#144c44', msg: '🥹 Sweetest Heart! Caught smiling & tearing up happily during Hast Melap!' },
     { label: 'Joota\nPro', color: '#9f6b0c', msg: '👟 Master Negotiator! You’re leading the epic Joota Chupai deal!' },
   ];
@@ -832,7 +795,7 @@
     { label: 'સંગીત-ગરબા\nસ્ટાર', color: '#8b1c2e', msg: '🎶 સંગીત અને ગરબા ચેમ્પિયન! ૧૫ ફેબ્રુઆરીએ સૌ તમારા સ્ટેપ કોપી કરશે!' },
     { label: 'ભોજન\nVIP', color: '#0f5e55', msg: '🍯 મીઠાઈ એક્સપર્ટ! ૧૭ ફેબ્રુઆરીએ ભોજન સમારંભમાં તમારી ફર્સ્ટ લાઇન!' },
     { label: 'જાનના\nહીરો', color: '#c48a14', msg: '🥁 જાનના બેસ્ટ ડાન્સર! ૧૬ ફેબ્રુઆરીએ બપોરે ૨ વાગ્યે ધમાલ પાક્કી!' },
-    { label: 'સેલ્ફી\nસ્ટાર', color: '#5c1424', msg: '📸 સેલ્ફી ચેમ્પિયન! મિહિર-જૈમિની સાથે ૧૦૦+ ફોટા પાક્કા!' },
+    { label: 'સેલ્ફી\nસ્ટાર', color: '#5c1424', msg: '📸 સેલ્ફી ચેમ્પિયન! ડૉ. મિહિર-ડૉ. જૈમિની સાથે ૧૦૦+ ફોટા પાક્કા!' },
     { label: 'પ્રેમાળ\nઆશીર્વાદ', color: '#144c44', msg: '🥹 સૌથી મીઠું હૃદય! હસ્ત મેળાપ સમયે ખુશીના આંસુ આવી જશે!' },
     { label: 'જૂતા\nમાસ્ટર', color: '#9f6b0c', msg: '👟 જૂતા છુપાઈના સુપરસ્ટાર! નેગોશિએશનની જવાબદારી તમારી!' },
   ];
@@ -865,7 +828,7 @@
       wCtx.translate(cx, cy);
       wCtx.rotate(start + arc / 2);
       wCtx.fillStyle = '#fff5d1';
-      wCtx.font = currentLang === 'gu' ? 'bold 12px "Noto Serif Gujarati", sans-serif' : 'bold 12px "Plus Jakarta Sans", sans-serif';
+      wCtx.font = currentLang === 'gu' ? 'bold 12px "Noto Serif Gujarati", sans-serif' : '600 11px "Montserrat", sans-serif';
       wCtx.textAlign = 'right';
       const lines = slice.label.split('\n');
       lines.forEach((line, li) => {
@@ -912,8 +875,8 @@
     const el = document.getElementById('diyaStatus');
     if (litCount === diyaBtns.length) {
       el.textContent = currentLang === 'gu'
-        ? '✨ બધા ૭ દીવા પ્રગટી ઊઠ્યા! મિહિર અને જૈમિનીને આપના પાવન આશીર્વાદ મળ્યા!'
-        : '✨ All 7 sacred diyas illuminated! May Maa Umiya bless Mihir & Jaimini forever!';
+        ? '✨ બધા ૭ દીવા પ્રગટી ઊઠ્યા! ડૉ. મિહિર અને ડૉ. જૈમિનીને આપના પાવન આશીર્વાદ મળ્યા!'
+        : '✨ All 7 sacred diyas illuminated! May Maa Umiya bless Dr. Mihir & Dr. Jaimini forever!';
     } else if (currentLang === 'gu') {
       el.textContent = `${litCount} / ૭ દીવા પ્રગટ્યા — આશીર્વાદ આપવા દીવા પર ટૅપ કરો!`;
     } else {
@@ -943,28 +906,28 @@
      ------------------------------------------------------------------- */
   const CAL_EVENTS = {
     ganesh: {
-      title: 'Ganesh Sthapna & Lagn Vadhavvanu - Mihir & Jaimini',
+      title: 'Ganesh Sthapna & Lagn Vadhavvanu - Dr. Mihir & Dr. Jaimini',
       start: '20270214T180000',
       end: '20270214T193000',
       loc: 'Ramjinagar Bhag-1, Juna Laxmipura, Palanpur, Gujarat',
       desc: 'Ganesh Sthapna (6:00 PM) and Lagn Vadhavvanu Muhurt (6:00-7:00 PM). Samvat 2083 Maha Sud-8.'
     },
     dandiya: {
-      title: 'Sangeet & Dandiya Raas - Mihir & Jaimini Wedding',
+      title: 'Sangeet & Dandiya Raas - Dr. Mihir & Dr. Jaimini Wedding',
       start: '20270215T180000',
       end: '20270215T230000',
       loc: 'Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur, Gujarat',
       desc: 'Join us for a joyful evening of Sangeet, dance performances & Dandiya Raas!'
     },
     wedding: {
-      title: 'Mihir weds Jaimini - Jaan Prasthan & Hast Melap',
+      title: 'Dr. Mihir weds Dr. Jaimini - Jaan Prasthan & Hast Melap',
       start: '20270216T140000',
       end: '20270216T193000',
       loc: 'Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur, Gujarat',
       desc: 'Jaan Prasthan at 2:00 PM from residence; Hast Melap 5:30 PM - 7:30 PM. Samvat 2083 Maha Sud-10.'
     },
     feast: {
-      title: 'Bhojan Samarambh - Mihir & Jaimini Wedding Feast',
+      title: 'Bhojan Samarambh - Dr. Mihir & Dr. Jaimini Wedding Feast',
       start: '20270217T180000',
       end: '20270217T223000',
       loc: 'Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur, Gujarat',
@@ -1007,7 +970,7 @@
 
   // Hero WhatsApp Share
   const shareText = encodeURIComponent(
-    '✨ || Shree Ganeshay Namah || ✨\n\nYou are warmly invited to the royal wedding celebration of *MIHIR & JAIMINI*!\n\n📅 14–17 February 2027 (Hast Melap: Tue, 16 Feb • 5:30 PM – 7:30 PM)\n📍 Shree 31 Gam Kadva Patidar Samaj Vadi, Gathaman Road, Palanpur\n\nWith love,\nMr. Anilbhai Karshanbhai Rod (Patel) & Mrs. Shantaben\n📞 +91 99795 65101'
+    '✨ || Shree Ganeshay Namah || ✨\n\nYou are warmly invited to the wedding celebration of *DR. MIHIR & DR. JAIMINI*!\n\n📅 14–17 February 2027 (Hast Melap: Tue, 16 Feb • 5:30 PM – 7:30 PM)\n📍 Shree 31 Gam Kadva Patidar Samaj Vadi, Gathaman Road, Palanpur\n\nWith love,\nMr. Anilbhai Patel & Mrs. Shantaben\n📞 +91 99795 65101'
   );
   document.getElementById('heroShareBtn').href = `https://wa.me/?text=${shareText}`;
 
@@ -1025,75 +988,7 @@
   });
 
   /* -------------------------------------------------------------------
-     13. RSVP & LOCAL BLESSINGS WALL (WITH WHATSAPP DIRECT)
-     ------------------------------------------------------------------- */
-  const DEFAULT_WISHES = [
-    {
-      name: 'Rod (Patel) Family',
-      squad: 'Hosts',
-      wish: 'We cannot wait to welcome every dear friend and relative to Palanpur for four unforgettable days of love, garba, and blessings! 🙏✨'
-    },
-    {
-      name: 'Kantilal & Manjulaben Family',
-      squad: 'Team Jaimini 👑',
-      wish: 'May Lord Ganesh and Maa Umiya bless Mihir & Jaimini with endless laughter, harmony, and togetherness forever! ❤️'
-    }
-  ];
-
-  function loadWishes() {
-    try {
-      const saved = JSON.parse(localStorage.getItem('mj_wishes') || 'null');
-      return Array.isArray(saved) && saved.length ? saved : DEFAULT_WISHES;
-    } catch {
-      return DEFAULT_WISHES;
-    }
-  }
-
-  function escapeHTML(str) {
-    return str.replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
-  }
-
-  function renderWishes() {
-    const list = document.getElementById('wishesList');
-    const wishes = loadWishes();
-    list.innerHTML = wishes.map((w) => `
-      <div class="wish-card">
-        <div class="wish-head">
-          <span class="wish-author">${escapeHTML(w.name)}</span>
-          <span class="wish-badge">${escapeHTML(w.squad)}</span>
-        </div>
-        <p class="wish-body">“${escapeHTML(w.wish)}”</p>
-      </div>
-    `).join('');
-  }
-  renderWishes();
-
-  document.getElementById('rsvpForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name = document.getElementById('guestName').value.trim();
-    const count = document.getElementById('guestCount').value;
-    const squad = document.getElementById('guestSquad').value;
-    const wish = document.getElementById('guestWish').value.trim() || 'Wishing Mihir & Jaimini a lifetime of joy, love, and laughter! ✨';
-    const events = Array.from(document.querySelectorAll('input[name="ev"]:checked')).map((i) => i.value);
-
-    const wishes = loadWishes();
-    wishes.unshift({ name, squad, wish });
-    localStorage.setItem('mj_wishes', JSON.stringify(wishes.slice(0, 30)));
-    renderWishes();
-
-    const waMsg = encodeURIComponent(
-      `🙏 *RSVP — Mihir & Jaimini Wedding*\n\n👤 Name: ${name}\n👥 Guests: ${count}\n🎉 Squad: ${squad}\n📅 Joining: ${events.join(', ') || 'All Events'}\n💌 Blessing: ${wish}`
-    );
-    document.getElementById('waSendLink').href = `https://wa.me/${HOST_PHONE}?text=${waMsg}`;
-    document.getElementById('whatsappConfirm').hidden = false;
-
-    burstConfetti(55, window.innerWidth / 2, window.innerHeight * 0.65);
-    playSoftChime(523.25, 1.5, 0.06);
-    showToast(currentLang === 'gu' ? 'તમારી શુભેચ્છા ઉમેરાઈ ગઈ!' : 'Blessing added to the Royal Guestbook!');
-  });
-
-  /* -------------------------------------------------------------------
-     14. INITIALIZE
+     13. INITIALIZE
      ------------------------------------------------------------------- */
   applyLanguage(currentLang);
   drawFortuneWheel();

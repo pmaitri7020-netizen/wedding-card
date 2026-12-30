@@ -22,11 +22,11 @@
   --ink-soft: #6a4437;
   --marigold: #e37d18;
 
-  --font-display: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
-  --font-serif-caps: 'Cinzel', Georgia, serif;
-  --font-script: 'Great Vibes', cursive;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-serif-caps: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Alex Brush', cursive;
   --font-body: 'Cormorant Garamond', Georgia, serif;
-  --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Montserrat', system-ui, -apple-system, sans-serif;
   --font-guj: 'Noto Serif Gujarati', 'Nirmala UI', serif;
 
   --shadow-royal: 0 22px 55px rgba(26, 4, 8, 0.35);
@@ -305,15 +305,25 @@ img {
 
 .gate-blessing {
   display: inline-flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 10px 26px;
+  border-radius: 999px;
+  background: rgba(34, 4, 10, 0.9);
+  border: 1.5px solid #f5df96;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 22px rgba(245, 223, 150, 0.3);
   font-family: var(--font-serif-caps);
-  font-size: clamp(0.7rem, 1.6vw, 0.86rem);
+  font-size: clamp(0.84rem, 1.9vw, 1.02rem);
+  font-weight: 700;
   letter-spacing: 0.14em;
-  color: var(--gold-bright);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
-  margin-bottom: 18px;
+  color: #fff3c4;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75), 0 0 12px rgba(245, 223, 150, 0.35);
+  margin: 4px auto 18px;
+}
+.gate-blessing .blessing-line.sub {
+  font-size: clamp(0.76rem, 1.6vw, 0.92rem);
+  color: #f7d97e;
 }
 
 .royal-seal {
@@ -372,7 +382,7 @@ img {
 .seal-monogram {
   font-family: var(--font-display);
   font-size: 1.95rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1.1;
   letter-spacing: 0.04em;
 }
@@ -402,9 +412,9 @@ img {
 
 .gate-names {
   font-family: var(--font-display);
-  font-size: clamp(1.9rem, 5vw, 3.1rem);
-  font-weight: 900;
-  letter-spacing: 0.08em;
+  font-size: clamp(1.6rem, 4.4vw, 2.7rem);
+  font-weight: 600;
+  letter-spacing: 0.05em;
   color: #fff3c7;
   text-shadow: 0 4px 18px rgba(0, 0, 0, 0.75);
 }
@@ -624,25 +634,40 @@ img {
   z-index: 3;
   max-width: 820px;
   width: 100%;
-  padding-top: clamp(75px, 12vw, 130px);
+  padding-top: clamp(135px, 19vw, 220px);
 }
 
 .sacred-lines {
-  margin-bottom: 14px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin: 0 auto 22px;
+  padding: 13px 32px;
+  border-radius: 999px;
+  background: rgba(34, 4, 10, 0.88);
+  border: 1.5px solid #f5df96;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.55),
+    0 0 26px rgba(245, 223, 150, 0.28),
+    inset 0 0 14px rgba(245, 223, 150, 0.12);
+  backdrop-filter: blur(6px);
+  position: relative;
+  z-index: 5;
 }
 
 .sacred-text {
   font-family: var(--font-serif-caps);
-  font-size: clamp(0.8rem, 1.8vw, 0.98rem);
-  letter-spacing: 0.2em;
-  color: var(--gold-bright);
-  font-weight: 600;
+  font-size: clamp(0.95rem, 2.2vw, 1.24rem);
+  letter-spacing: 0.18em;
+  color: #fff5c8;
+  font-weight: 700;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8), 0 0 14px rgba(245, 223, 150, 0.45);
 }
 .sacred-text.sub {
-  font-size: clamp(0.75rem, 1.6vw, 0.9rem);
-  color: #f4cb6a;
-  opacity: 0.92;
-  margin-top: 3px;
+  font-size: clamp(0.86rem, 1.9vw, 1.08rem);
+  color: #f7d97e;
+  margin-top: 1px;
 }
 
 .ganesha-frame {
@@ -710,9 +735,9 @@ img {
 
 .couple-hero-names .name-word {
   font-family: var(--font-display);
-  font-size: clamp(2.85rem, 9.2vw, 5.4rem);
-  font-weight: 900;
-  letter-spacing: 0.1em;
+  font-size: clamp(2.4rem, 8.2vw, 5.1rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.55));
 }
 
@@ -1029,10 +1054,10 @@ img {
 
 .spotlight-name {
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3.6vw, 2.35rem);
-  font-weight: 900;
+  font-size: clamp(1.85rem, 3.6vw, 2.45rem);
+  font-weight: 600;
   color: var(--crimson);
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
 }
 
 .union-emblem {
@@ -1138,7 +1163,7 @@ img {
   display: block;
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3.2rem);
-  font-weight: 900;
+  font-weight: 600;
   color: var(--gold-bright);
   line-height: 1.05;
 }
@@ -1248,7 +1273,7 @@ img {
 .rev-big {
   font-family: var(--font-display);
   font-size: 3.3rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1;
   color: var(--maroon);
 }
@@ -1340,7 +1365,7 @@ img {
   color: var(--gold-bright);
   border: 3px solid var(--gold-bright);
   font-family: var(--font-display);
-  font-weight: 900;
+  font-weight: 700;
   font-size: 1.05rem;
   display: grid;
   place-items: center;
@@ -2081,15 +2106,15 @@ img {
   font-family: var(--font-display);
   font-size: 1.2rem;
   color: var(--gold-bright);
-  font-weight: 900;
+  font-weight: 700;
 }
 .footer-emblem span { color: #f06060; }
 
 .footer-names {
   font-family: var(--font-display);
-  font-size: clamp(1.9rem, 5vw, 3rem);
-  font-weight: 900;
-  letter-spacing: 0.1em;
+  font-size: clamp(1.65rem, 4.4vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
 }
 
 .footer-date {
@@ -2179,8 +2204,10 @@ img {
   .lantern.l2, .lantern.l3 { display: none; }
   .lantern.l1 { left: 4%; height: 105px; }
   .lantern.l4 { right: 4%; height: 105px; }
-  .hero-section { padding-top: 80px; }
-  .hero-inner { padding-top: 72px; }
+  .hero-section { padding-top: 76px; }
+  .hero-inner { padding-top: 112px; }
+  .sacred-lines { padding: 10px 18px; border-radius: 22px; }
+  .gate-blessing { padding: 8px 16px; border-radius: 20px; }
   .sub-events { grid-template-columns: 1fr; }
   .countdown-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .form-row.two-col { grid-template-columns: 1fr; }
