@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Mihir &amp; Jaimini | Royal Wedding Invitation • 16 Feb 2027</title>
+  <meta name="description" content="With the blessings of Shree Ganeshji and Shree Umiya Mataji, Mr. Anilbhai Karshanbhai Rod (Patel) &amp; Mrs. Shantaben cordially invite you to the royal wedding celebration of Mihir &amp; Jaimini in Palanpur, Gujarat." />
+  <meta property="og:title" content="Mihir weds Jaimini — Royal Wedding Invitation" />
+  <meta property="og:description" content="14–17 February 2027 • Palanpur, Gujarat. Open the royal palace doors to celebrate with us!" />
+  <meta property="og:image" content="assets/couple-royal.jpg" />
+  <meta name="theme-color" content="#3D0A13" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Great+Vibes&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="gate-locked">
+  <!-- Full-screen falling petals & gold confetti canvas -->
+  <canvas id="petalsCanvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle top scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ROYAL PALACE DOORS OPENING CURTAIN -->
+  <div class="palace-gate" id="palaceGate" role="dialog" aria-modal="true" aria-label="Open Royal Wedding Invitation">
+    <div class="gate-door gate-door-left">
+      <div class="door-arch">
+        <div class="door-panel">
+          <div class="door-studs"></div>
+          <div class="door-mandala door-mandala-left"></div>
+          <span class="shubh-labh shubh-text" data-i18n="shubh">SHUBH</span>
+          <div class="door-ring"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gate-door gate-door-right">
+      <div class="door-arch">
+        <div class="door-panel">
+          <div class="door-studs"></div>
+          <div class="door-mandala door-mandala-right"></div>
+          <span class="shubh-labh labh-text" data-i18n="labh">LABH</span>
+          <div class="door-ring"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center Toran & Wax Seal Medallion -->
+    <div class="gate-center" id="gateCenter">
+      <img src="assets/royal-toran.jpg" alt="" class="gate-toran-img" aria-hidden="true" />
+      <div class="gate-blessing">
+        <span data-i18n="inv_ganesh">|| Shree Ganeshay Namah ||</span>
+        <span class="dot-sep">•</span>
+        <span data-i18n="inv_umiya">|| Shree Umiya Matay Namah ||</span>
+      </div>
+
+      <button class="royal-seal" id="openGateBtn" type="button" aria-label="Tap to open the royal invitation">
+        <span class="seal-pulse"></span>
+        <span class="seal-ring">
+          <span class="seal-monogram">M <span class="heart-gem">♥</span> J</span>
+          <span class="seal-date">16 • 02 • 2027</span>
+        </span>
+      </button>
+
+      <div class="gate-title">
+        <p class="gate-kicker" data-i18n="gate_kicker">The Royal Wedding Patrika of</p>
+        <h1 class="gate-names">MIHIR <span class="amp">&amp;</span> JAIMINI</h1>
+        <p class="gate-hint" data-i18n="gate_hint">Tap the golden royal seal to enter the celebration</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING UTILITY BAR (Language, Music, Petals, Quick Nav) -->
+  <div class="floating-controls" aria-label="Invitation controls">
+    <button class="ctrl-pill" id="langToggle" type="button" title="Switch language English / Gujarati">
+      <span class="ctrl-icon">अ</span>
+      <span id="langLabel">ગુજરાતી</span>
+    </button>
+    <button class="ctrl-pill ctrl-icon-only" id="musicToggle" type="button" title="Toggle royal ambient melody" aria-pressed="false">
+      <span id="musicIcon">♫</span>
+    </button>
+    <button class="ctrl-pill ctrl-icon-only" id="petalBtn" type="button" title="Shower marigold petals">
+      <span>✿</span>
+    </button>
+  </div>
+
+  <!-- SUBTLE STICKY NAV -->
+  <nav class="royal-nav" id="royalNav" aria-label="Invitation sections">
+    <a href="#hero" class="nav-brand">M <span>♥</span> J</a>
+    <div class="nav-links">
+      <a href="#family" data-i18n="nav_invite">Invitation</a>
+      <a href="#muhurat" data-i18n="nav_scratch">Muhurat</a>
+      <a href="#events" data-i18n="nav_events">Events</a>
+      <a href="#funzone" data-i18n="nav_fun">Fun Zone</a>
+      <a href="#venues" data-i18n="nav_venues">Venues</a>
+      <a href="#rsvp" data-i18n="nav_rsvp">RSVP</a>
+    </div>
+  </nav>
+
+  <main id="mainContent">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-toran-wrap" aria-hidden="true">
+        <img src="assets/royal-toran.jpg" alt="" class="hero-toran" />
+      </div>
+
+      <div class="hero-lanterns" aria-hidden="true">
+        <div class="lantern l1"><span></span></div>
+        <div class="lantern l2"><span></span></div>
+        <div class="lantern l3"><span></span></div>
+        <div class="lantern l4"><span></span></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="sacred-lines reveal">
+          <p class="sacred-text" data-i18n="inv_ganesh">|| Shree Ganeshay Namah ||</p>
+          <p class="sacred-text sub" data-i18n="inv_umiya">|| Shree Umiya Matay Namah ||</p>
+        </div>
+
+        <div class="ganesha-frame reveal">
+          <div class="mandala-spin" aria-hidden="true"></div>
+          <img src="assets/ganesha-royal.jpg" alt="Royal golden Lord Ganesha seated on a lotus" class="ganesha-img" />
+        </div>
+
+        <div class="hero-title-block reveal">
+          <p class="hero-kicker" data-i18n="hero_kicker">A Royal Gujarati Celebration of Love</p>
+          <div class="royal-divider" aria-hidden="true"><span></span>◆<span></span></div>
+
+          <h1 class="couple-hero-names">
+            <span class="name-word gold-shimmer">MIHIR</span>
+            <span class="weds-script" data-i18n="weds">weds</span>
+            <span class="name-word gold-shimmer">JAIMINI</span>
+          </h1>
+
+          <div class="royal-divider" aria-hidden="true"><span></span>❖<span></span></div>
+
+          <p class="hero-date-pill">
+            <span data-i18n="hero_date">14 – 17 February 2027</span>
+            <span class="sep">•</span>
+            <span data-i18n="hero_city">Palanpur, Gujarat</span>
+          </p>
+          <p class="hero-samvat" data-i18n="hero_samvat">Vikram Samvat 2083 • Maha Sud 8 to 11</p>
+
+          <div class="hero-actions">
+            <button class="btn-gold" id="heroCalendarBtn" type="button">
+              <span>📅</span> <span data-i18n="btn_save_cal">Save the Date</span>
+            </button>
+            <a class="btn-outline-gold" id="heroShareBtn" href="#" target="_blank" rel="noopener">
+              <span>💬</span> <span data-i18n="btn_share">Share on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span data-i18n="scroll_down">Scroll to explore</span>
+        <div class="cue-arrow">↓</div>
+      </div>
+    </section>
+
+    <!-- Ornamental Wave Separator -->
+    <div class="band-border" aria-hidden="true"></div>
+
+    <!-- ==================== ROYAL INVITATION / FAMILY SECTION ==================== -->
+    <section class="parchment-section family-section" id="family">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="fam_eyebrow">Shubh Vivah Nimantran</p>
+          <h2 class="section-title" data-i18n="fam_title">With Divine Blessings</h2>
+          <div class="ornament-line" aria-hidden="true"><span></span>✦<span></span></div>
+        </div>
+
+        <div class="patrika-card reveal">
+          <div class="corner-filigree tl" aria-hidden="true"></div>
+          <div class="corner-filigree tr" aria-hidden="true"></div>
+          <div class="corner-filigree bl" aria-hidden="true"></div>
+          <div class="corner-filigree br" aria-hidden="true"></div>
+
+          <p class="shloka-quote" data-i18n="shloka">
+            “Two souls, one timeless rhythm — blessed by Lord Ganesh and Maa Umiya, united with the love of two cherished families.”
+          </p>
+
+          <div class="family-grid">
+            <!-- Groom's Side (Hosts!) -->
+            <div class="family-pillar groom-pillar">
+              <span class="pillar-badge" data-i18n="host_badge">Warmly Hosting</span>
+              <p class="parents-lead" data-i18n="groom_parents_lead">With immense joy &amp; gratitude,</p>
+              <h3 class="parents-name" data-i18n="groom_parents">Mr. Anilbhai Karshanbhai Rod (Patel)<br />&amp; Mrs. Shantaben</h3>
+              <p class="invite-line" data-i18n="invite_body">cordially invite you &amp; your family to bless and celebrate the auspicious wedding of their beloved son</p>
+              <div class="spotlight-name">MIHIR</div>
+            </div>
+
+            <div class="union-emblem" aria-hidden="true">
+              <div class="union-ring">
+                <span>&amp;</span>
+              </div>
+              <span class="union-caption" data-i18n="together">Two Hearts • One Bond</span>
+            </div>
+
+            <!-- Bride's Side -->
+            <div class="family-pillar bride-pillar">
+              <span class="pillar-badge bride-badge" data-i18n="bride_badge">With Love</span>
+              <p class="parents-lead" data-i18n="bride_parents_lead">Beloved daughter of</p>
+              <h3 class="parents-name" data-i18n="bride_parents">Mr. Kantilal<br />&amp; Mrs. Manjulaben</h3>
+              <p class="invite-line" data-i18n="bride_note">bringing grace, laughter, and endless warmth as our families unite forever in joy and tradition</p>
+              <div class="spotlight-name">JAIMINI</div>
+            </div>
+          </div>
+
+          <!-- Royal Couple Illustration Showcase -->
+          <div class="couple-showcase reveal">
+            <div class="couple-arch-frame">
+              <img src="assets/couple-royal.jpg" alt="Royal Gujarati miniature illustration of Mihir and Jaimini under a marigold mandap" class="couple-img" />
+            </div>
+            <div class="couple-caption-box">
+              <p class="couple-tagline" data-i18n="couple_tagline">“From childhood dreams to a lifelong dance — welcome to our grand Palanpur celebration!”</p>
+              <p class="couple-hashtag">#MihirWedsJaimini &nbsp;•&nbsp; #MJForever2027</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COUNTDOWN & SCRATCH-TO-REVEAL MUHURAT ==================== -->
+    <section class="royal-maroon-section muhurat-section" id="muhurat">
+      <div class="subtle-jali-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="eyebrow gold" data-i18n="cd_eyebrow">The Grand Countdown</p>
+          <h2 class="section-title gold-text" data-i18n="cd_title">Counting Down to Hast Melap</h2>
+          <p class="section-sub" data-i18n="cd_sub">Every heartbeat brings the Baraat closer to the dance floor!</p>
+        </div>
+
+        <div class="countdown-grid reveal" id="countdown" aria-live="polite">
+          <div class="cd-arch">
+            <span class="cd-num" id="cdDays">00</span>
+            <span class="cd-label" data-i18n="cd_days">Days</span>
+          </div>
+          <div class="cd-arch">
+            <span class="cd-num" id="cdHours">00</span>
+            <span class="cd-label" data-i18n="cd_hours">Hours</span>
+          </div>
+          <div class="cd-arch">
+            <span class="cd-num" id="cdMins">00</span>
+            <span class="cd-label" data-i18n="cd_mins">Minutes</span>
+          </div>
+          <div class="cd-arch">
+            <span class="cd-num" id="cdSecs">00</span>
+            <span class="cd-label" data-i18n="cd_secs">Seconds</span>
+          </div>
+        </div>
+
+        <!-- FUN GOLD-FOIL SCRATCH CARD -->
+        <div class="scratch-wrapper reveal">
+          <div class="scratch-header">
+            <span class="fun-pill" data-i18n="scratch_pill">✨ Interactive Surprise</span>
+            <h3 class="scratch-heading" data-i18n="scratch_title">Scratch the Royal Gold Foil to Reveal the Shubh Muhurat!</h3>
+            <p class="scratch-tip" data-i18n="scratch_tip">Use your finger or mouse to gently rub the shining gold card below</p>
+          </div>
+
+          <div class="scratch-card-frame">
+            <div class="scratch-reveal-content" id="scratchRevealContent">
+              <p class="rev-kicker" data-i18n="rev_kicker">Shubh Hast Melap Muhurat</p>
+              <div class="rev-date">
+                <span class="rev-day" data-i18n="rev_day">Tuesday</span>
+                <span class="rev-big">16</span>
+                <span class="rev-month" data-i18n="rev_month">FEB 2027</span>
+              </div>
+              <p class="rev-time" data-i18n="rev_time">5:30 PM – 7:30 PM</p>
+              <p class="rev-samvat" data-i18n="rev_samvat">Samvat 2083 • Maha Sud-10</p>
+              <p class="rev-venue" data-i18n="rev_venue">31 Gam Kadva Patidar Samaj Vadi, Palanpur</p>
+            </div>
+            <canvas id="scratchCanvas" aria-label="Gold foil scratch card for wedding date"></canvas>
+          </div>
+
+          <div class="scratch-actions">
+            <button class="btn-outline-gold btn-sm" id="revealScratchBtn" type="button" data-i18n="btn_reveal">Tap to Reveal Instantly</button>
+            <button class="btn-ghost-gold btn-sm" id="resetScratchBtn" type="button" hidden data-i18n="btn_scratch_again">Reset Foil</button>
+          </div>
+          <p class="scratch-status" id="scratchStatus" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="band-border" aria-hidden="true"></div>
+
+    <!-- ==================== 4-DAY MANGALIK PRASANGO TIMELINE ==================== -->
+    <section class="parchment-section events-section" id="events">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="ev_eyebrow">Four Days of Royal Festivities</p>
+          <h2 class="section-title" data-i18n="ev_title">Mangalik Prasango</h2>
+          <p class="section-sub dark" data-i18n="ev_sub">Mark every sacred ritual, garba beat, and royal feast on your calendar</p>
+          <div class="ornament-line" aria-hidden="true"><span></span>✦<span></span></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-spine" aria-hidden="true"></div>
+
+          <!-- DAY 1 -->
+          <article class="timeline-item left reveal">
+            <div class="timeline-dot">1</div>
+            <div class="event-card day1-card">
+              <div class="event-day-strip">
+                <span class="day-badge" data-i18n="d1_day">Day 1 • Sunday</span>
+                <span class="day-date" data-i18n="d1_date">14 Feb 2027</span>
+              </div>
+              <p class="event-samvat" data-i18n="d1_samvat">Samvat 2083 • Maha Sud-8</p>
+              <div class="event-icon-row">
+                <span class="ritual-icon">🪔</span>
+                <h3 class="event-title" data-i18n="d1_title">Ganesh Sthapna &amp; Lagn Vadhavvanu</h3>
+              </div>
+              <div class="sub-events">
+                <div class="sub-event-box">
+                  <strong data-i18n="d1_ev1">Ganesh Sthapna</strong>
+                  <span class="time-tag" data-i18n="d1_t1">6:00 PM</span>
+                </div>
+                <div class="sub-event-box">
+                  <strong data-i18n="d1_ev2">Lagn Vadhavvanu Muhurt</strong>
+                  <span class="time-tag" data-i18n="d1_t2">6:00 PM – 7:00 PM</span>
+                </div>
+              </div>
+              <p class="event-venue"><span>📍</span> <span data-i18n="venue_home_short">At Our Residence • Ramjinagar Bhag-1, Juna Laxmipura, Palanpur</span></p>
+              <div class="dress-chip"><span>✨</span> <span data-i18n="d1_dress">Vibe: Auspicious Yellow, Gold &amp; Traditional</span></div>
+              <div class="event-actions">
+                <button class="btn-card-action cal-btn" data-event="ganesh" type="button">📅 <span data-i18n="add_cal">Add to Calendar</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DAY 2 -->
+          <article class="timeline-item right reveal">
+            <div class="timeline-dot emerald">2</div>
+            <div class="event-card day2-card">
+              <div class="event-banner-img">
+                <img src="assets/dandiya-royal.jpg" alt="Festive royal Gujarati Sangeet and Dandiya Raas night illustration" />
+                <span class="banner-ribbon" data-i18n="d2_ribbon">Sangeet &amp; Dandiya Night</span>
+              </div>
+              <div class="event-day-strip emerald">
+                <span class="day-badge" data-i18n="d2_day">Day 2 • Monday</span>
+                <span class="day-date" data-i18n="d2_date">15 Feb 2027</span>
+              </div>
+              <p class="event-samvat" data-i18n="d2_samvat">Samvat 2083 • Maha Sud-9</p>
+              <div class="event-icon-row">
+                <span class="ritual-icon">🎶</span>
+                <h3 class="event-title" data-i18n="d2_title">Sangeet &amp; Dandiya Raas</h3>
+              </div>
+              <div class="sub-events single">
+                <div class="sub-event-box emerald-box">
+                  <strong data-i18n="d2_ev1">Sangeet Beats, Dance Performances &amp; Sparkling Dandiya Raas!</strong>
+                  <span class="time-tag" data-i18n="d2_t1">6:00 PM Onwards</span>
+                </div>
+              </div>
+              <p class="event-venue"><span>📍</span> <span data-i18n="venue_main_full">Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur</span></p>
+              <div class="dress-chip emerald-chip"><span>💃</span> <span data-i18n="d2_dress">Vibe: Chaniya Choli, Kediyu, Glam Ethnic &amp; Your Best Dance Moves!</span></div>
+              <div class="event-actions">
+                <button class="btn-card-action cal-btn" data-event="dandiya" type="button">📅 <span data-i18n="add_cal">Add to Calendar</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DAY 3 -->
+          <article class="timeline-item left reveal">
+            <div class="timeline-dot crimson">3</div>
+            <div class="event-card day3-card">
+              <div class="event-banner-img">
+                <img src="assets/baraat-royal.jpg" alt="Royal Gujarati Baraat elephant procession illustration" />
+                <span class="banner-ribbon crimson" data-i18n="d3_ribbon">The Royal Wedding Day</span>
+              </div>
+              <div class="event-day-strip crimson">
+                <span class="day-badge" data-i18n="d3_day">Day 3 • Tuesday</span>
+                <span class="day-date" data-i18n="d3_date">16 Feb 2027</span>
+              </div>
+              <p class="event-samvat" data-i18n="d3_samvat">Samvat 2083 • Maha Sud-10</p>
+              <div class="event-icon-row">
+                <span class="ritual-icon">🐘</span>
+                <h3 class="event-title" data-i18n="d3_title">Jaan Prasthan &amp; Hast Melap</h3>
+              </div>
+              <div class="sub-events">
+                <div class="sub-event-box crimson-box">
+                  <strong data-i18n="d3_ev1">Jaan Prasthan (Royal Baraat)</strong>
+                  <span class="time-tag" data-i18n="d3_t1">2:00 PM</span>
+                </div>
+                <div class="sub-event-box crimson-box">
+                  <strong data-i18n="d3_ev2">Hast Melap (Wedding Muhurat)</strong>
+                  <span class="time-tag" data-i18n="d3_t2">5:30 PM – 7:30 PM</span>
+                </div>
+              </div>
+              <p class="event-venue"><span>📍</span> <span data-i18n="venue_main_full">Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur</span></p>
+              <div class="dress-chip crimson-chip"><span>👑</span> <span data-i18n="d3_dress">Vibe: Royal Maroon, Ivory, Gold &amp; Heritage Silks</span></div>
+              <div class="event-actions">
+                <button class="btn-card-action cal-btn" data-event="wedding" type="button">📅 <span data-i18n="add_cal">Add to Calendar</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DAY 4 -->
+          <article class="timeline-item right reveal">
+            <div class="timeline-dot gold-dot">4</div>
+            <div class="event-card day4-card">
+              <div class="event-day-strip gold-strip">
+                <span class="day-badge" data-i18n="d4_day">Day 4 • Wednesday</span>
+                <span class="day-date" data-i18n="d4_date">17 Feb 2027</span>
+              </div>
+              <p class="event-samvat" data-i18n="d4_samvat">Samvat 2083 • Maha Sud-11</p>
+              <div class="event-icon-row">
+                <span class="ritual-icon">🍽️</span>
+                <h3 class="event-title" data-i18n="d4_title">Bhojan Samarambh</h3>
+              </div>
+              <div class="sub-events single">
+                <div class="sub-event-box gold-box">
+                  <strong data-i18n="d4_ev1">Grand Royal Wedding Feast &amp; Blessings</strong>
+                  <span class="time-tag" data-i18n="d4_t1">6:00 PM Onwards (Until Your Arrival)</span>
+                </div>
+              </div>
+              <p class="event-venue"><span>📍</span> <span data-i18n="venue_main_full">Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur</span></p>
+              <div class="dress-chip"><span>🍯</span> <span data-i18n="d4_dress">Vibe: Come Hungry, Leave Happy &amp; Blessed!</span></div>
+              <div class="event-actions">
+                <button class="btn-card-action cal-btn" data-event="feast" type="button">📅 <span data-i18n="add_cal">Add to Calendar</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FUN ZONE: UNIQUE INTERACTIVE GAMES ==================== -->
+    <section class="emerald-section fun-section" id="funzone">
+      <div class="subtle-jali-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="eyebrow gold" data-i18n="fun_eyebrow">Because Weddings Should Be Joyful!</p>
+          <h2 class="section-title gold-text" data-i18n="fun_title">The Royal Fun Zone</h2>
+          <p class="section-sub" data-i18n="fun_sub">Pick your squad, spin your Baraat destiny, and light a sacred diya for Mihir &amp; Jaimini</p>
+        </div>
+
+        <div class="fun-grid">
+          <!-- GAME 1: TEAM MIHIR VS TEAM JAIMINI BATTLE -->
+          <div class="fun-card reveal">
+            <span class="fun-mini-badge" data-i18n="g1_badge">Squad Showdown</span>
+            <h3 data-i18n="g1_title">Pick Your Wedding Squad!</h3>
+            <p class="fun-desc" data-i18n="g1_desc">Who brings more energy to the dance floor — Team Baraat or Team Swagat?</p>
+
+            <div class="squad-buttons">
+              <button class="squad-btn team-mihir" id="voteMihirBtn" type="button">
+                <span class="sq-emoji">🥁</span>
+                <strong data-i18n="team_mihir">Team Mihir</strong>
+                <small data-i18n="team_mihir_sub">Baraat Legends</small>
+              </button>
+              <div class="vs-circle">VS</div>
+              <button class="squad-btn team-jaimini" id="voteJaiminiBtn" type="button">
+                <span class="sq-emoji">👑</span>
+                <strong data-i18n="team_jaimini">Team Jaimini</strong>
+                <small data-i18n="team_jaimini_sub">Swagat Queens</small>
+              </button>
+            </div>
+
+            <div class="squad-meter-wrap" aria-live="polite">
+              <div class="squad-meter">
+                <div class="meter-mihir" id="meterMihir" style="width:52%"></div>
+                <div class="meter-jaimini" id="meterJaimini" style="width:48%"></div>
+              </div>
+              <div class="meter-labels">
+                <span id="pctMihir">52% Mihir</span>
+                <span id="pctJaimini">48% Jaimini</span>
+              </div>
+              <p class="squad-quip" id="squadQuip" data-i18n="squad_default">Tap a side to cast your royal cheer!</p>
+            </div>
+
+            <div class="excited-wrap">
+              <p class="excited-label" data-i18n="excited_label">Most excited for:</p>
+              <div class="excited-chips" id="excitedChips">
+                <button type="button" class="ex-chip" data-msg="Sangeet playlist &amp; Garba steps warmed up! See you at 6 PM sharp on 15 Feb! 🎶💃" data-i18n="chip_dandiya">🎶 Sangeet &amp; Dandiya</button>
+                <button type="button" class="ex-chip" data-msg="Naagin dance permission officially GRANTED! 🐍🥁" data-i18n="chip_baraat">🥁 Jaan Dance</button>
+                <button type="button" class="ex-chip" data-msg="Pro tip: Skip lunch on 17 Feb — the Bhojan Samarambh is legendary! 🍯" data-i18n="chip_feast">🍽️ Royal Feast</button>
+                <button type="button" class="ex-chip" data-msg="Mihir &amp; Jaimini can't wait to hug you &amp; snap a selfie! 📸" data-i18n="chip_couple">💑 Couple Selfies</button>
+              </div>
+              <p class="excited-reply" id="excitedReply" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <!-- GAME 2: SPIN THE ROYAL BARAAT FORECAST WHEEL -->
+          <div class="fun-card reveal wheel-card">
+            <span class="fun-mini-badge" data-i18n="g2_badge">Wedding Fortune</span>
+            <h3 data-i18n="g2_title">Spin Your Wedding Destiny!</h3>
+            <p class="fun-desc" data-i18n="g2_desc">Discover your official role at Mihir &amp; Jaimini’s wedding celebrations</p>
+
+            <div class="wheel-stage">
+              <div class="wheel-pointer" aria-hidden="true">▼</div>
+              <canvas id="fortuneWheel" width="280" height="280" aria-label="Royal wedding fortune wheel"></canvas>
+              <button class="wheel-center-btn" id="spinBtn" type="button" data-i18n="spin_go">SPIN</button>
+            </div>
+
+            <div class="fortune-result" id="fortuneResult" aria-live="polite">
+              <span data-i18n="fortune_default">Tap SPIN to reveal your hilarious royal title!</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GAME 3: INTERACTIVE "LIGHT A SACRED DIYA" WALL -->
+        <div class="diya-wall reveal">
+          <div class="diya-wall-head">
+            <span class="fun-mini-badge" data-i18n="g3_badge">Sacred Blessings</span>
+            <h3 data-i18n="g3_title">Light a Diya to Bless Mihir &amp; Jaimini</h3>
+            <p class="fun-desc" data-i18n="g3_desc">Tap each brass diya below to illuminate their new journey with warmth and prosperity</p>
+          </div>
+          <div class="diyas-row" id="diyasRow">
+            <button class="diya-btn" type="button" aria-label="Light diya 1">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_1">Love</span>
+            </button>
+            <button class="diya-btn" type="button" aria-label="Light diya 2">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_2">Joy</span>
+            </button>
+            <button class="diya-btn" type="button" aria-label="Light diya 3">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_3">Health</span>
+            </button>
+            <button class="diya-btn" type="button" aria-label="Light diya 4">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_4">Laughter</span>
+            </button>
+            <button class="diya-btn" type="button" aria-label="Light diya 5">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_5">Prosperity</span>
+            </button>
+            <button class="diya-btn" type="button" aria-label="Light diya 6">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_6">Harmony</span>
+            </button>
+            <button class="diya-btn" type="button" aria-label="Light diya 7">
+              <span class="flame"></span><span class="diya-bowl">🪔</span><span class="diya-word" data-i18n="dw_7">Forever</span>
+            </button>
+          </div>
+          <p class="diya-count" id="diyaStatus" aria-live="polite">0 / 7 diyas illuminated — tap to send blessings!</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="band-border" aria-hidden="true"></div>
+
+    <!-- ==================== VENUES & SHUBH STHAL ==================== -->
+    <section class="parchment-section venues-section" id="venues">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="ven_eyebrow">Where to Celebrate</p>
+          <h2 class="section-title" data-i18n="ven_title">Royal Venues &amp; Directions</h2>
+          <div class="ornament-line" aria-hidden="true"><span></span>✦<span></span></div>
+        </div>
+
+        <div class="venues-grid">
+          <!-- Main Wedding / Dandiya / Bhojan Venue -->
+          <div class="venue-card reveal">
+            <div class="venue-crown">🏛️</div>
+            <span class="venue-type-pill" data-i18n="ven1_type">Sangeet &amp; Dandiya • Wedding • Bhojan Samarambh</span>
+            <h3 data-i18n="ven1_name">Shree 31 Gam Kadva Patidar Samaj Vadi</h3>
+            <p class="venue-addr" data-i18n="ven1_addr">
+              Behind Sadhimata Mandir, Gathaman Road,<br />
+              Palanpur, Dist. Banaskantha, Gujarat
+            </p>
+            <p class="venue-dates-note" data-i18n="ven1_note">15 Feb (Sangeet &amp; Dandiya) • 16 Feb (Hast Melap) • 17 Feb (Feast)</p>
+            <div class="venue-buttons">
+              <a class="btn-maroon" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=31+Gam+Kadva+Patidar+Samaj+Vadi+Gathaman+Road+Palanpur+Gujarat">
+                🗺️ <span data-i18n="btn_maps">Open in Google Maps</span>
+              </a>
+              <button class="btn-soft copy-btn" type="button" data-copy="Shree 31 Gam Kadva Patidar Samaj Vadi, Behind Sadhimata Mandir, Gathaman Road, Palanpur, Dist. Banaskantha, Gujarat">
+                📋 <span data-i18n="btn_copy">Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Shubh Sthal (Mihir's Residence) -->
+          <div class="venue-card reveal">
+            <div class="venue-crown">🏡</div>
+            <span class="venue-type-pill home-pill" data-i18n="ven2_type">Shubh Sthal • Groom’s Residence</span>
+            <h3 data-i18n="ven2_name">Shree Anilbhai Karshanbhai Rod (Patel)</h3>
+            <p class="venue-addr" data-i18n="ven2_addr">
+              Ramjinagar Bhag-1, Juna Laxmipura,<br />
+              Palanpur, Dist. Banaskantha, Gujarat
+            </p>
+            <p class="venue-dates-note" data-i18n="ven2_note">14 Feb (Ganesh Sthapna) • 16 Feb (Jaan Prasthan at 2 PM)</p>
+            <div class="phone-highlight">
+              <span>📞</span> <a href="tel:+919979565101" data-i18n="phone_display">+91 99795 65101</a>
+            </div>
+            <div class="venue-buttons">
+              <a class="btn-maroon" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ramjinagar+Juna+Laxmipura+Palanpur+Gujarat">
+                🗺️ <span data-i18n="btn_maps">Open in Google Maps</span>
+              </a>
+              <a class="btn-soft" href="tel:+919979565101">
+                📞 <span data-i18n="btn_call">Call Family</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RSVP & BLESSINGS WALL ==================== -->
+    <section class="royal-maroon-section rsvp-section" id="rsvp">
+      <div class="subtle-jali-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="eyebrow gold" data-i18n="rsvp_eyebrow">Your Presence Is Our Greatest Gift</p>
+          <h2 class="section-title gold-text" data-i18n="rsvp_title">RSVP &amp; Royal Guestbook</h2>
+          <p class="section-sub" data-i18n="rsvp_sub">Drop a blessing on the wall &amp; send your RSVP directly to our family on WhatsApp</p>
+        </div>
+
+        <div class="rsvp-layout">
+          <!-- RSVP Form -->
+          <form class="rsvp-form reveal" id="rsvpForm">
+            <div class="form-row">
+              <label for="guestName" data-i18n="lbl_name">Your Name / Family Name</label>
+              <input id="guestName" type="text" required placeholder="e.g., Rameshbhai Patel &amp; Family" />
+            </div>
+
+            <div class="form-row two-col">
+              <div>
+                <label for="guestCount" data-i18n="lbl_guests">Number of Guests</label>
+                <select id="guestCount">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5+">5+ (Whole Squad!)</option>
+                </select>
+              </div>
+              <div>
+                <label for="guestSquad" data-i18n="lbl_squad">Cheer Squad</label>
+                <select id="guestSquad">
+                  <option value="Team Mihir">Team Mihir 🥁</option>
+                  <option value="Team Jaimini">Team Jaimini 👑</option>
+                  <option value="Both — Pure Vibes!">Both — Pure Vibes! ✨</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label data-i18n="lbl_events">Which events are you joining?</label>
+              <div class="checkbox-grid">
+                <label class="chk-pill"><input type="checkbox" name="ev" value="Ganesh Sthapna (14 Feb)" checked /> <span data-i18n="chk_1">Ganesh Sthapna</span></label>
+                <label class="chk-pill"><input type="checkbox" name="ev" value="Sangeet & Dandiya Raas (15 Feb)" checked /> <span data-i18n="chk_2">Sangeet &amp; Dandiya</span></label>
+                <label class="chk-pill"><input type="checkbox" name="ev" value="Wedding / Hast Melap (16 Feb)" checked /> <span data-i18n="chk_3">Wedding</span></label>
+                <label class="chk-pill"><input type="checkbox" name="ev" value="Bhojan Samarambh (17 Feb)" checked /> <span data-i18n="chk_4">Bhojan Feast</span></label>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="guestWish" data-i18n="lbl_wish">Warm Blessing / Fun Advice for the Couple</label>
+              <textarea id="guestWish" rows="3" placeholder="Wishing Mihir &amp; Jaimini a lifetime of laughter, garba, and happiness!"></textarea>
+            </div>
+
+            <div class="rsvp-buttons">
+              <button type="submit" class="btn-gold btn-block" data-i18n="btn_post_rsvp">Post Blessing &amp; Prepare WhatsApp RSVP</button>
+            </div>
+            <div class="whatsapp-confirm" id="whatsappConfirm" hidden>
+              <p data-i18n="wa_ready">Blessing added to the wall! Send it to Mihir’s family directly on WhatsApp:</p>
+              <a class="btn-whatsapp" id="waSendLink" href="#" target="_blank" rel="noopener">
+                💬 <span data-i18n="btn_send_wa">Send RSVP on WhatsApp (+91 99795 65101)</span>
+              </a>
+            </div>
+          </form>
+
+          <!-- Live Blessings Wall -->
+          <div class="blessings-wall reveal">
+            <h3 class="wall-title" data-i18n="wall_title">Royal Blessings Wall</h3>
+            <div class="wishes-list" id="wishesList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== GRAND FOOTER ==================== -->
+  <footer class="royal-footer">
+    <div class="band-border" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-emblem">M <span>♥</span> J</div>
+      <h2 class="footer-names gold-shimmer">MIHIR &amp; JAIMINI</h2>
+      <p class="footer-date" data-i18n="footer_date">16 February 2027 • Palanpur, Gujarat</p>
+      <p class="footer-note" data-i18n="footer_note">
+        With heartfelt compliments &amp; eager anticipation,<br />
+        <strong>Rod (Patel) Family &amp; Relatives</strong><br />
+        Shree Anilbhai Karshanbhai Rod (Patel) &amp; Mrs. Shantaben • +91 99795 65101
+      </p>
+      <div class="footer-tags">#MihirWedsJaimini &nbsp;•&nbsp; #ShubhVivah2027</div>
+      <div class="footer-actions">
+        <button class="btn-outline-gold btn-sm" id="replayGateBtn" type="button">
+          🏰 <span data-i18n="btn_replay">Replay Palace Doors</span>
+        </button>
+        <a class="btn-ghost-gold btn-sm" href="#hero">↑ <span data-i18n="btn_top">Back to Top</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
